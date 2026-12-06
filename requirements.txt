@@ -1,0 +1,8 @@
+streamlit>=1.40
+tensorflow-cpu
+scikit-image
+matplotlib
+pillow
+numpy
+# Tip: pin tensorflow-cpu to the version you trained with, for example tensorflow-cpu==2.xx.x
+# (run: import tensorflow as tf; print(tf.__version__) in Colab)
