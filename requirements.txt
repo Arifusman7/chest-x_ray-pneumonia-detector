@@ -1,0 +1,6 @@
+streamlit
+tensorflow==2.21.0
+scikit-image
+matplotlib
+numpy
+pillow
